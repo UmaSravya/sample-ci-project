@@ -6,6 +6,7 @@ app = Flask(__name__)
 def hello():
     return 'This is a sample CI project!!!'
 
+
 if __name__ == '__main__':
     app.run()
     
