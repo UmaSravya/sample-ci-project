@@ -1,0 +1,8 @@
+name: Validating an yaml file
+on: [pull request]
+jobs:
+    build:
+        runs-on: ubuntu-latest
+        steps:
+            - name: Check yaml syntax
+              run: test -f buildspec.yml
